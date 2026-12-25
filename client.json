@@ -1,0 +1,12 @@
+{
+  "client_id": "https://sergiobastosimportrust.github.io/app-client/client.json",
+  "client_name": "App Client",
+  "redirect_uris": [
+    "http://localhost:55116/callback",
+    "http://127.0.0.1:55116/callback"
+  ],
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
+  "application_type": "native",
+  "token_endpoint_auth_method": "none"
+}
